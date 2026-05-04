@@ -1,6 +1,7 @@
 # listforge-prompts
 
 > The exact production prompts powering [listforge.dev](https://listforge.dev) — a free AI listing optimizer for Amazon, TikTok Shop, and Shopify sellers.
+**Live app:** [listforge.dev](https://listforge.dev) · **App source code:** [Dariamks/ListForge](https://github.com/Dariamks/ListForge) · **License:** MIT
 
 We're publishing every prompt the live tool uses, with no edits, redactions,
 or "marketing version vs real version" sleight of hand. If you find a bug or
